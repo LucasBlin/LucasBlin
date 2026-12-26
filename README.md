@@ -20,7 +20,8 @@ A few products I've built on the side:
 
 | 📦 Project | 📝 Description | 🧰 Stack |
 |---|---|---|
-| 🛟 [**SafeBeacon**](https://safebeacon.app) | A dead man's switch for the web: sends a message to your loved ones in case of emergency. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| 💡 [**Toggethers**](https://toggethers.fr) | A pair of connected lamps for friends who play: press yours when you're free, and theirs lights up. Custom ESP8266 firmware, real-time WebSocket backend and 3D-printed enclosure. | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| 🛟 [**Welpp**](https://welpp.io) | A dead man's switch for the web: sends a message to your loved ones in case of emergency. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
 | 🕸️ [**Mesh**](https://mesh.blin-lucas.fr) | Build and explore the network of your acquaintances. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
 | 🎙️ **PodAsk** | Makes podcasts interactive by letting listeners ask the host questions, powered by AI. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
 
